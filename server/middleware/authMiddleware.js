@@ -1,4 +1,4 @@
-// server/middleware/authMiddleware.js
+//clerk implementation
 import { Clerk } from '@clerk/clerk-sdk-node';
 import 'dotenv/config';
 
